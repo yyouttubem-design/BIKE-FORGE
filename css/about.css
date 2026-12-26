@@ -1,0 +1,381 @@
+
+body {
+    margin: 0;
+    background-color: #f2f7ff;
+    font-family: 'Roboto', serif;
+    background-color: #000000;
+    height: 293vh;
+}
+h1, h2 {
+   font-family: 'Playfair Display', serif;
+}
+
+header {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    left: 0;
+    padding: 0px 20px;
+    background-color: #ffffff;
+    width: 100%;
+    height: 40px;
+    z-index: 10;
+}
+header h2 {
+    color: #263B50;
+    font-weight: 800;
+}
+header h2 span {
+    color: #E87532;
+}
+
+nav {
+    display: flex;
+    margin: 0px 40px;
+    gap: 30px;
+}
+nav a {
+    text-decoration: none;
+    color: #263B50;
+    
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 3.0)),
+        url("../img/онас1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 93.2vh;
+    margin-top: 40px;
+    
+}
+.hero h1 {
+    color: #ffffff;
+    font-size: 43px;
+    margin-bottom: 30px;
+    margin-top: 135px;
+}
+.hero h3 {
+    color: #B8C7D6;
+    margin-top: 0;
+}
+
+
+
+
+.hero-title3 {
+    opacity: 0;
+    transform: scale(0.97);
+
+    transition: 1.5s ease;
+}
+.hero-title3.show {
+    opacity: 1;
+    transform: scale(1);
+}
+.hero-description3{
+    opacity: 0;
+    transform: scale(0.97);
+    transition: opacity 1.5s ease, transform 1.5s ease;
+}
+
+.hero-description3.show{
+    opacity: 1;
+    transform:  scale(1);
+}
+
+
+
+
+
+
+
+.about {
+    display: flex;
+    flex-direction: column;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 1.99),
+            transparent 50%,
+            rgba(0, 0, 0, 1.99)
+        ),
+        url("../img/онас2.jpg");
+       
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+}
+
+.about h1 span {
+    display: inline;
+    color: #eff4fc;
+    
+
+}
+.about .h1-about {
+    margin: 30px;
+}
+.about h1 .title-first {
+    white-space: nowrap;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.cards .card {
+    display: flex;
+    justify-content: flex-start;
+    
+    background-color: #ffffffb1;
+    height: 100px;
+    width: 96%;
+    margin: 0 auto;
+    border-radius: 13px;
+    transition:  0.4s ease;
+}
+.cards .card:hover {
+    background-color: #ffffffeb;
+    transform: scale(1.01);
+}
+
+
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+
+.card h1 {
+    display: inline-block ;
+    color: #E87532;
+    margin-top: 33px;
+    margin-left: 15px;
+    margin-bottom: 0;
+    font-family: 'Roboto', serif;
+    font-weight: 500;
+    font-size: 26px;
+    width: fit-content;
+    
+}
+.card h3 {
+    display: inline-block;
+    
+    margin-top: 15px;
+    margin-bottom:25px;
+    font-family: 'Roboto', serif;
+    font-weight: 500;
+    width: fit-content;
+}
+.card h4 {
+    display: inline-block;
+    margin-top: 0;
+    font-weight: 400;
+    color: #526477;
+    font-family: 'Roboto', serif;
+    width: fit-content;
+}
+
+
+
+
+
+.cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 3.0), rgba(0, 0, 0, 0.40)),
+        url("../img/онас3.jpg");
+ 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.cta h1 {
+    color: #ffffff;
+    margin-bottom: 0;
+    margin-top: 20px;
+}
+.cta h3 {
+    color: #E87532;
+    background-color: #20303f98;
+    padding: 10px;
+    border-radius: 15px;
+    margin-top: 150px;
+    margin-bottom: 0;
+}
+.cta h4 {
+    color: #585965;
+}
+.cta a {
+    padding: 12px;
+    border: none;
+    text-decoration: none;
+    border-radius: 8px;
+    background-color: #E87532;
+    color: #000;
+    margin-top: 30px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.cta a:hover {
+    background-color: #e6aa87;
+    transform: translateY(-1px);
+}
+.cta a:active {
+    transform: translateY(0);
+}
+
+
+
+
+
+@media (max-width: 480px) {
+    header {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(176, 176, 200);
+    width: 100vw;
+    padding: 0;
+    
+    }
+
+    header h2 {
+        display: none;
+        flex-direction: row;
+        align-items: center;
+        
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(5px, calc(23.91vw - 54.78px), 60px);
+        margin: 0 ;
+        
+        
+        
+   
+}
+
+    nav a {
+        background-color: #1100ff21;
+        padding: 2px;
+        border-radius: 6px;
+        font-size: clamp(15px, 3.5vw, 22px);
+        white-space: nowrap;
+    }
+
+
+
+
+    .hero {
+        display: flex;
+        text-align: center;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+    }
+
+    .hero h1 {
+        margin-bottom: 30px;
+        margin-top: 100px;
+    }
+
+
+
+    .about {
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+}
+
+    .about h1 span {
+    display: block;
+    text-align: center;
+    line-height: 1.5;
+    }
+    .about .h1-about {
+        margin-top: 0px;
+        text-align: center;
+        border-radius: 20px;
+        padding: px;
+    }
+    .about h1 .title-first {
+        color: #ffae7f;
+        min-width: 200px;
+        font-size: clamp(15px, 8vw, 50px);
+    }
+    .about h1 .title-last {
+        color: #ffd6be;
+    }
+
+
+    .cta {
+        text-align: center;
+    }
+
+
+
+    .card h3 {
+    display: inline-block;
+    margin-left: 15px;
+    margin-top: 20px;
+    margin-bottom: 14px;
+    font-weight: 500;
+    font-family: 'Roboto', serif;
+     
+}
+
+
+.card h4 {
+    display: inline-block;
+    margin-left: 15px;
+    margin-top: 0px;
+    font-weight: 400;
+    color: #526477;
+    font-family: 'Roboto', serif;
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+}
+
+
+
+
+}
+
+
